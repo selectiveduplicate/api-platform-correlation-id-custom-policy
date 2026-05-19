@@ -1,0 +1,15 @@
+name: correlation-id
+version: v1.0.0
+description: >
+  Ensures every request and response carries an X-Correlation-Id header. If the
+  incoming request already includes X-Correlation-Id, the policy preserves the 
+  existing value and forwards to the backend. If the header is absent, it 
+  generates a new correlation ID (version 4 UUID). In both cases, the same value 
+  is added to the response headers.
+parameters:
+  type: object
+  additionalProperties: false
+  properties: {}
+systemParameters:
+  type: object
+  properties: {}
